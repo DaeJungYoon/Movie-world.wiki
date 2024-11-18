@@ -3,13 +3,13 @@
     <th>Tag Name</th>
     <th>Description</th>
     <th>Body</th>
-    <th>Footer</th>
+    <th>Footer(작업번호 작성 #{num})</th>
   </tr>
   <tr>
     <td>Feat</td>
     <td>새로운 기능을 추가</td>
     <td>본문은 한 줄당 72자 내로 작성한다.</td>
-    <td>이슈 트래커 ID를 작성한다.</td>
+    <td></td>
   </tr>
   <tr>
     <td>Fix</td>
